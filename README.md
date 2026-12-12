@@ -15,3 +15,5 @@ These developments sharpen rather than resolve the original anomaly. Preservatio
 The silence surrounding preservation is consequently more difficult to explain than the silence surrounding cryonics alone. This paper examines that expanded anomaly, its implications for Core Belief Immunity and technological diffusion, and the empirical distinctions made possible by the diversification of preservation methods.
 
 [Rights](LICENSE)
+
+[Zenodo preprint](https://zenodo.org/records/25130740) · [DOI 10.5281/zenodo.25130740](https://doi.org/10.5281/zenodo.25130740)
